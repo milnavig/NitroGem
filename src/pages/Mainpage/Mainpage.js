@@ -13,6 +13,7 @@ import Details from "../../pages/Details/Details"
 import PromotePage from "../../pages/PromotePage/PromotePage.js"
 import RequireWallet from "../../components/RequireWallet/RequireWallet"
 import WalletEntry from "../WalletEntry/WalletEntry"
+import ProductLanding from "../ProductLanding/ProductLanding"
 
 import { WalletProvider } from "../../context"
 
@@ -32,6 +33,7 @@ export const Mainpage = () => {
       <BrowserRouter>
         <Routes>
           <Route path="/" element={<WalletEntry />} />
+          <Route path="/product" element={<ProductLanding />} />
           <Route element={<MainShell />}>
             <Route
               path="/home"
